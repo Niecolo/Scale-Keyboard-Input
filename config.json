@@ -1,0 +1,14 @@
+{
+  "com_port": "COM4",
+  "baud_rate": 9600,
+  "decimal_places": 2,
+  "auto_transmit": true,
+  "transmission_delay": 1,
+  "hotkey": "ctrl+alt+w",
+  "start_with_windows": true,
+  "startup_method": "shortcut",
+  "show_notifications": true,
+  "connection_timeout": 2,
+  "max_retries": 3,
+  "duplicate_threshold_ms": 500
+}
